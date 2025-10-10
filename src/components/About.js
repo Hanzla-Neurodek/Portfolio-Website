@@ -134,34 +134,6 @@ const About = () => {
               </div>
             </div>
 
-            <div className="skills-preview card">
-              <div className="card-header">
-                <FaCode className="card-icon" />
-                <h3>Technical Skills</h3>
-              </div>
-              <div className="skills-grid">
-                <div className="skill-category">
-                  <h4>Frontend & Backend</h4>
-                  <div className="skill-tags">
-                    <span className="skill-tag">Next.js</span>
-                    <span className="skill-tag">React.js</span>
-                    <span className="skill-tag">Node.js</span>
-                    <span className="skill-tag">TypeScript</span>
-                    <span className="skill-tag">Express.js</span>
-                  </div>
-                </div>
-                <div className="skill-category">
-                  <h4>Databases & CMS</h4>
-                  <div className="skill-tags">
-                    <span className="skill-tag">MongoDB</span>
-                    <span className="skill-tag">PostgreSQL</span>
-                    <span className="skill-tag">Supabase</span>
-                    <span className="skill-tag">Firebase</span>
-                    <span className="skill-tag">WordPress</span>
-                  </div>
-                </div>
-              </div>
-            </div>
           </div>
         </div>
 

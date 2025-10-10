@@ -113,7 +113,7 @@ const Hero = () => {
         
         <div className="hero-social">
           <a 
-            href="https://linkedin.com/in/hanzlashakeel" 
+            href="https://www.linkedin.com/in/hanzla-bin-shakeel-746545269?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" 
             target="_blank" 
             rel="noopener noreferrer"
             className="social-link"

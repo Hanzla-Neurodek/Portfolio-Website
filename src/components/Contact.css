@@ -84,6 +84,24 @@
   transition: all 0.3s ease;
 }
 
+.contact-text {
+  flex: 1;
+}
+
+.contact-text h4 {
+  color: var(--text-color);
+  margin-bottom: 0.3rem;
+  font-size: 1rem;
+  font-weight: 600;
+  opacity: 1;
+}
+
+.contact-text .contact-link {
+  color: #1a252f;
+  opacity: 1;
+  font-weight: 700;
+}
+
 .contact-item:hover {
   background: var(--primary-color);
   color: var(--white);
@@ -120,10 +138,14 @@
 }
 
 .contact-link {
-  color: var(--dark-gray);
+  color: #1a252f;
   text-decoration: none;
   font-size: 0.95rem;
   transition: color 0.3s ease;
+  display: block;
+  opacity: 1;
+  visibility: visible;
+  font-weight: 700;
 }
 
 .contact-item:hover .contact-link {

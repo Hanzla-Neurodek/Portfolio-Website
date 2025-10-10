@@ -54,7 +54,10 @@ const Skills = () => {
         { name: "TypeScript", icon: <FaJs />, level: 85 },
         { name: "JavaScript", icon: <FaJs />, level: 90 },
         { name: "HTML5", icon: <FaHtml5 />, level: 95 },
-        { name: "CSS3", icon: <FaCss3Alt />, level: 90 }
+        { name: "CSS3", icon: <FaCss3Alt />, level: 90 },
+        { name: "WordPress", icon: <FaCode />, level: 90 },
+        { name: "Elementor", icon: <FaCode />, level: 85 },
+        { name: "WooCommerce", icon: <FaCode />, level: 85 }
       ]
     },
     {
@@ -64,7 +67,8 @@ const Skills = () => {
         { name: "Node.js", icon: <FaNodeJs />, level: 90 },
         { name: "Express.js", icon: <FaNodeJs />, level: 85 },
         { name: "Supabase", icon: <FaDatabase />, level: 80 },
-        { name: "Firebase", icon: <FaDatabase />, level: 75 }
+        { name: "Firebase", icon: <FaDatabase />, level: 75 },
+        { name: "WordPress Plugins", icon: <FaTools />, level: 80 }
       ]
     },
     {
@@ -73,7 +77,8 @@ const Skills = () => {
       skills: [
         { name: "MongoDB", icon: <SiMongodb />, level: 90 },
         { name: "PostgreSQL", icon: <SiMysql />, level: 85 },
-        { name: "WordPress", icon: <FaCode />, level: 90 }
+        { name: "WordPress Themes", icon: <FaCode />, level: 90 },
+        { name: "WordPress CMS", icon: <FaDatabase />, level: 90 }
       ]
     },
     {
@@ -174,10 +179,11 @@ const Skills = () => {
           <div className="summary-card card">
             <h3>Skills Summary</h3>
             <p>
-              With expertise in MERN/PERN stack development and WordPress, I'm equipped to 
-              deliver scalable, modern web solutions. Successfully delivered multiple live 
-              client projects including Clenova.co.uk, demonstrating proficiency in full-stack 
-              development with real-world applications.
+              With expertise in MERN/PERN stack development, WordPress, WooCommerce, Elementor, 
+              and custom themes/plugins development, I'm equipped to deliver scalable, modern 
+              web solutions. Successfully delivered multiple live client projects including 
+              Clenova.co.uk, MedAlign Solutions, and VLT Advisers, demonstrating proficiency 
+              in both modern development and WordPress ecosystem.
             </p>
             <div className="summary-highlights">
               <div className="highlight">
@@ -190,7 +196,7 @@ const Skills = () => {
               </div>
               <div className="highlight">
                 <span className="highlight-number">WordPress</span>
-                <span className="highlight-text">Specialist</span>
+                <span className="highlight-text">Expert</span>
               </div>
               <div className="highlight">
                 <span className="highlight-number">1+</span>

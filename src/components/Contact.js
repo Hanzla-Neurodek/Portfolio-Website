@@ -12,6 +12,7 @@ import {
   FaCheckCircle,
   FaExclamationCircle
 } from 'react-icons/fa';
+import emailjs from '@emailjs/browser';
 import './Contact.css';
 
 const Contact = () => {
@@ -50,6 +51,11 @@ const Contact = () => {
     };
   }, []);
 
+  // Initialize EmailJS
+  useEffect(() => {
+    emailjs.init("mFWRBjJKQQwyf3XpT");
+  }, []);
+
   const handleInputChange = (e) => {
     const { name, value } = e.target;
     setFormData(prev => ({
@@ -63,10 +69,23 @@ const Contact = () => {
     setIsSubmitting(true);
     setFormStatus({ type: '', message: '' });
 
-    // Simulate form submission
     try {
-      // Here you would typically send the data to your backend
-      await new Promise(resolve => setTimeout(resolve, 2000));
+      // EmailJS configuration
+      const templateParams = {
+        from_name: formData.name,
+        from_email: formData.email,
+        subject: formData.subject || 'Contact Form Message',
+        message: formData.message,
+        to_name: 'Hanzla Bin Shakeel'
+      };
+
+      // Send email using EmailJS
+      await emailjs.send(
+        'service_stusym8',
+        'template_4v6yrzb',
+        templateParams,
+        'mFWRBjJKQQwyf3XpT'
+      );
       
       setFormStatus({
         type: 'success',
@@ -80,9 +99,10 @@ const Contact = () => {
         message: ''
       });
     } catch (error) {
+      console.error('EmailJS Error:', error);
       setFormStatus({
         type: 'error',
-        message: 'Sorry, there was an error sending your message. Please try again.'
+        message: 'Sorry, there was an error sending your message. Please try again or contact me directly at hanzlabinshakiil@gmail.com'
       });
     } finally {
       setIsSubmitting(false);
@@ -114,7 +134,7 @@ const Contact = () => {
     {
       icon: <FaLinkedin />,
       name: "LinkedIn",
-      url: "https://linkedin.com/in/hanzlashakeel",
+      url: "https://www.linkedin.com/in/hanzla-bin-shakeel-746545269?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
       color: "#0077B5"
     },
     {

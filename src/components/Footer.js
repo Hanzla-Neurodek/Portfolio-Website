@@ -16,7 +16,7 @@ const Footer = () => {
     {
       icon: <FaLinkedin />,
       name: "LinkedIn",
-      url: "https://linkedin.com/in/hanzlashakeel",
+      url: "https://www.linkedin.com/in/hanzla-bin-shakeel-746545269?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
       color: "#0077B5"
     },
     {
@@ -108,7 +108,7 @@ const Footer = () => {
                 <p className="contact-item">
                   <FaLinkedin className="contact-icon" />
                   <a 
-                    href="https://linkedin.com/in/hanzlashakeel" 
+                    href="https://www.linkedin.com/in/hanzla-bin-shakeel-746545269?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" 
                     target="_blank" 
                     rel="noopener noreferrer"
                   >
