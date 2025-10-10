@@ -34,7 +34,7 @@ const Footer = () => {
     {
       icon: <FaEnvelope />,
       name: "Email",
-      url: "mailto:hanzla@example.com",
+      url: "mailto:hanzlabinshakiil@gmail.com",
       color: "#EA4335"
     }
   ];
@@ -62,8 +62,8 @@ const Footer = () => {
             <div className="footer-brand">
               <h3 className="brand-name">Hanzla Bin Shakeel</h3>
               <p className="brand-description">
-                BS Computer Science Graduate with a passion for creating innovative 
-                software solutions. Ready to make an impact in the tech industry.
+                MERN Stack Web Developer | Full-Stack Developer | WordPress Expert. 
+                Currently working at Neurodek. Passionate about clean code and scalable solutions.
               </p>
               <div className="social-links">
                 {socialLinks.map((social, index) => (
@@ -103,7 +103,7 @@ const Footer = () => {
               <div className="contact-info">
                 <p className="contact-item">
                   <FaEnvelope className="contact-icon" />
-                  <a href="mailto:hanzla@example.com">hanzla@example.com</a>
+                  <a href="mailto:hanzlabinshakiil@gmail.com">hanzlabinshakiil@gmail.com</a>
                 </p>
                 <p className="contact-item">
                   <FaLinkedin className="contact-icon" />
@@ -138,10 +138,10 @@ const Footer = () => {
             </div>
             <div className="footer-stats">
               <span className="stat-item">
-                <strong>4.0</strong> Final Year Project GPA
+                <strong>5+</strong> Client Projects
               </span>
               <span className="stat-item">
-                <strong>BS</strong> Computer Science
+                <strong>MERN</strong> Stack Developer
               </span>
             </div>
           </div>

@@ -43,91 +43,168 @@ const Projects = () => {
   const projects = [
     {
       id: 1,
-      title: "Final Year Project - [Your Project Name]",
-      subtitle: "4.0 GPA Achievement",
-      description: "A comprehensive software solution that addresses real-world problems through innovative technology implementation. This project demonstrates advanced programming skills, system design capabilities, and practical problem-solving approaches.",
-      longDescription: "This final year project represents the culmination of my computer science education, showcasing my ability to design, develop, and implement a complete software solution. The project involved extensive research, planning, and execution, resulting in a fully functional system that meets all specified requirements and exceeds expectations.",
+      title: "FORMS.CLENOVA.CO.UK",
+      subtitle: "Client Project at Neurodek",
+      description: "Full-stack React + TypeScript SaaS application for business form management, featuring 13 forms of services with Supabase backend, digital signatures, image upload/compression, PDF generation, and email sending.",
+      longDescription: "A comprehensive business forms management system built for a UK-based client. The application implements mobile-first design, draft auto-saving, document management, audit logging, and secure cloud storage with comprehensive state management using React Hook Form, TanStack Query, and Zod validation.",
       image: "/api/placeholder/600/400",
       technologies: [
-        { name: "Python", icon: <SiPython /> },
-        { name: "Django", icon: <SiDjango /> },
-        { name: "MySQL", icon: <SiMysql /> },
-        { name: "JavaScript", icon: <SiJavascript /> },
-        { name: "HTML/CSS", icon: <FaCode /> }
+        { name: "React", icon: <SiReact /> },
+        { name: "TypeScript", icon: <SiJavascript /> },
+        { name: "Supabase", icon: <FaDatabase /> },
+        { name: "PostgreSQL", icon: <SiMysql /> },
+        { name: "Node.js", icon: <SiNodedotjs /> }
       ],
       features: [
-        "User authentication and authorization",
-        "Real-time data processing",
-        "Responsive web interface",
-        "Database optimization",
-        "API integration",
-        "Error handling and logging"
+        "13 business service forms with validation",
+        "Digital signature capture and storage",
+        "Image upload with compression",
+        "PDF generation from form data",
+        "Email notification system",
+        "Draft auto-saving functionality",
+        "Document management system",
+        "Audit logging and tracking",
+        "Mobile-first responsive design",
+        "Secure cloud storage integration"
       ],
-      github: "https://github.com/hanzlashakeel/final-year-project",
-      demo: "https://your-project-demo.com",
-      status: "Completed",
-      gpa: "4.0",
-      date: "2024",
-      category: "Web Application",
+      github: "https://github.com/hanzlashakeel",
+      demo: "https://forms.clenova.co.uk",
+      status: "Completed & Live",
+      date: "Aug 2025 - Sept 2025",
+      category: "SaaS Web Application",
       achievements: [
-        "Perfect 4.0 GPA score",
-        "Exceeded all project requirements",
-        "Implemented advanced features",
-        "Received positive feedback from evaluators"
+        "Successfully delivered to UK client on time",
+        "Built complete full-stack solution independently",
+        "Implemented complex form management system",
+        "Currently live and serving real users"
       ]
     },
     {
       id: 2,
-      title: "E-Commerce Web Application",
-      subtitle: "Full-Stack Development",
-      description: "A complete e-commerce platform with user management, product catalog, shopping cart, and payment integration.",
-      longDescription: "Developed a full-stack e-commerce application using modern web technologies. The project includes user authentication, product management, shopping cart functionality, and secure payment processing.",
+      title: "MEDCONNECT (Virtual Clinic)",
+      subtitle: "Final Year Project",
+      description: "A web-based telemedicine platform with user-friendly design. Built with Next.js, React.js, Tailwind CSS, Node.js, TypeScript, and MongoDB for comprehensive healthcare delivery.",
+      longDescription: "MEDCONNECT is a complete telemedicine platform developed as my final year project. The platform enables virtual consultations, appointment scheduling, and patient management with a modern, accessible interface.",
       image: "/api/placeholder/600/400",
       technologies: [
+        { name: "Next.js", icon: <SiReact /> },
         { name: "React", icon: <SiReact /> },
+        { name: "TypeScript", icon: <SiJavascript /> },
         { name: "Node.js", icon: <SiNodedotjs /> },
-        { name: "MongoDB", icon: <SiMongodb /> },
-        { name: "JavaScript", icon: <SiJavascript /> }
+        { name: "MongoDB", icon: <SiMongodb /> }
       ],
       features: [
-        "User registration and login",
-        "Product catalog with search",
-        "Shopping cart functionality",
-        "Payment gateway integration",
-        "Order management system",
-        "Admin dashboard"
+        "Virtual consultation system",
+        "Appointment scheduling and management",
+        "Patient record management",
+        "Doctor-patient messaging",
+        "Prescription management",
+        "User authentication and authorization",
+        "Responsive design with Tailwind CSS",
+        "Custom database management scripts"
       ],
-      github: "https://github.com/hanzlashakeel/ecommerce-app",
-      demo: "https://your-ecommerce-demo.com",
+      github: "https://github.com/hanzlashakeel/medconnect",
+      demo: "https://medconnect-demo.com",
       status: "Completed",
-      date: "2023",
-      category: "Web Application"
+      date: "March 2025 - June 2025",
+      category: "Telemedicine Platform",
+      achievements: [
+        "Comprehensive healthcare solution",
+        "Full-stack implementation",
+        "Modern tech stack utilization",
+        "Complete telemedicine platform"
+      ]
     },
     {
       id: 3,
-      title: "Task Management System",
-      subtitle: "Productivity Application",
-      description: "A collaborative task management system with real-time updates, team collaboration features, and project tracking capabilities.",
-      longDescription: "Built a comprehensive task management system that enables teams to collaborate effectively on projects. Features include real-time updates, file sharing, deadline tracking, and progress monitoring.",
+      title: "EXOMERCE.CO",
+      subtitle: "WordPress Freelance Project",
+      description: "E-commerce/digital service platform built with WordPress. Developed custom features for product/catalog management, improved UX/UI, and ensured cross-device responsiveness.",
+      longDescription: "Created and managed the complete WordPress site for Exomerce, an e-commerce and digital service platform. Implemented custom features, optimized page load speed, applied SEO best practices, and ensured site security to support high traffic and conversion goals.",
       image: "/api/placeholder/600/400",
       technologies: [
-        { name: "Java", icon: <FaCode /> },
-        { name: "MySQL", icon: <SiMysql /> },
+        { name: "WordPress", icon: <FaCode /> },
+        { name: "PHP", icon: <FaCode /> },
+        { name: "JavaScript", icon: <SiJavascript /> },
+        { name: "MySQL", icon: <SiMysql /> }
+      ],
+      features: [
+        "Custom WordPress theme development",
+        "Product/catalog management system",
+        "Enhanced UX/UI design",
+        "Cross-device responsive design",
+        "Page load speed optimization",
+        "SEO best practices implementation",
+        "Site security hardening",
+        "Payment gateway integration"
+      ],
+      github: "https://github.com/hanzlashakeel",
+      demo: "https://exomerce.co",
+      status: "Completed",
+      date: "March 2025 - June 2025",
+      category: "E-commerce Platform",
+      achievements: [
+        "Delivered complete e-commerce solution",
+        "Optimized for high traffic",
+        "SEO and security compliant",
+        "Client satisfaction achieved"
+      ]
+    },
+    {
+      id: 4,
+      title: "MEDALIGN SOLUTIONS",
+      subtitle: "WordPress Healthcare Project",
+      description: "Responsive WordPress site for MedAlign Solutions, a healthcare tech consultancy. Integrated custom plugins, optimized for load speed, and ensured HTTPS/security compliance.",
+      longDescription: "Designed and implemented a professional WordPress site for MedAlign Solutions. Collaborated with content and design teams to deliver a user-friendly interface that supports patient-centric services with focus on performance and security.",
+      image: "/api/placeholder/600/400",
+      technologies: [
+        { name: "WordPress", icon: <FaCode /> },
+        { name: "PHP", icon: <FaCode /> },
         { name: "JavaScript", icon: <SiJavascript /> }
       ],
       features: [
-        "Task creation and assignment",
-        "Real-time collaboration",
-        "File upload and sharing",
-        "Progress tracking",
-        "Team management",
-        "Notification system"
+        "Custom WordPress theme",
+        "Healthcare-focused design",
+        "Custom plugin integration",
+        "Load speed optimization",
+        "HTTPS/security compliance",
+        "Responsive design",
+        "Patient-centric interface",
+        "Content management system"
       ],
-      github: "https://github.com/hanzlashakeel/task-manager",
-      demo: "https://your-taskmanager-demo.com",
+      github: "https://github.com/hanzlashakeel",
+      demo: "https://medalignsolutions.com",
       status: "Completed",
-      date: "2023",
-      category: "Desktop Application"
+      date: "March 2025",
+      category: "Healthcare Website"
+    },
+    {
+      id: 5,
+      title: "VLT ADVISORS",
+      subtitle: "WordPress Financial Consultancy",
+      description: "Client-based WordPress website for VLT Advisers, a faith-focused financial consultancy. Optimized site performance, content layout, and user experience for better client engagement and SEO.",
+      longDescription: "Developed and maintained the WordPress website for VLT Advisers with focus on performance optimization, responsive design, plugin integration, and secure hosting for reliable digital presence.",
+      image: "/api/placeholder/600/400",
+      technologies: [
+        { name: "WordPress", icon: <FaCode /> },
+        { name: "PHP", icon: <FaCode /> },
+        { name: "JavaScript", icon: <SiJavascript /> }
+      ],
+      features: [
+        "WordPress site development",
+        "Performance optimization",
+        "Content layout optimization",
+        "Enhanced user experience",
+        "SEO optimization",
+        "Responsive design",
+        "Plugin integration",
+        "Secure hosting setup"
+      ],
+      github: "https://github.com/hanzlashakeel",
+      demo: "https://vltadvisers.com",
+      status: "Completed",
+      date: "January 2025",
+      category: "Financial Services Website"
     }
   ];
 
@@ -152,10 +229,6 @@ const Projects = () => {
               <div className="project-image">
                 <div className="image-placeholder">
                   <FaCode className="placeholder-icon" />
-                </div>
-                <div className="project-badge">
-                  <FaAward className="badge-icon" />
-                  <span>{projects[selectedProject].gpa} GPA</span>
                 </div>
               </div>
               
@@ -234,12 +307,6 @@ const Projects = () => {
                     <div className="image-placeholder">
                       <FaCode className="placeholder-icon" />
                     </div>
-                    {project.gpa && (
-                      <div className="gpa-badge">
-                        <FaAward className="badge-icon" />
-                        {project.gpa} GPA
-                      </div>
-                    )}
                   </div>
                   
                   <div className="card-content">

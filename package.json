@@ -1,7 +1,7 @@
 {
   "name": "hanzla-portfolio",
   "version": "1.0.0",
-  "description": "Professional portfolio website for Hanzla Bin Shakeel - BS Computer Science Graduate",
+  "description": "Professional portfolio website for Hanzla Bin Shakeel - MERN Stack Web Developer",
   "private": true,
   "dependencies": {
     "@testing-library/jest-dom": "^5.16.4",
@@ -41,9 +41,14 @@
   },
   "keywords": [
     "portfolio",
-    "computer-science",
-    "software-developer",
+    "mern-stack",
+    "full-stack-developer",
     "react",
+    "nextjs",
+    "nodejs",
+    "wordpress",
+    "typescript",
+    "web-developer",
     "hanzla-shakeel"
   ],
   "author": "Hanzla Bin Shakeel",

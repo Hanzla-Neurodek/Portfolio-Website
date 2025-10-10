@@ -46,57 +46,55 @@ const Skills = () => {
 
   const skillCategories = [
     {
-      title: "Programming Languages",
+      title: "Frontend Development",
       icon: <FaCode />,
       skills: [
-        { name: "Python", icon: <FaPython />, level: 85 },
-        { name: "Java", icon: <FaCode />, level: 80 },
+        { name: "Next.js", icon: <FaReact />, level: 90 },
+        { name: "React.js", icon: <FaReact />, level: 95 },
+        { name: "TypeScript", icon: <FaJs />, level: 85 },
         { name: "JavaScript", icon: <FaJs />, level: 90 },
-        { name: "C++", icon: <FaCode />, level: 75 },
         { name: "HTML5", icon: <FaHtml5 />, level: 95 },
         { name: "CSS3", icon: <FaCss3Alt />, level: 90 }
       ]
     },
     {
-      title: "Frameworks & Libraries",
+      title: "Backend Development",
       icon: <FaCode />,
       skills: [
-        { name: "React", icon: <FaReact />, level: 85 },
-        { name: "Node.js", icon: <FaNodeJs />, level: 80 },
-        { name: "Django", icon: <SiDjango />, level: 75 },
-        { name: "Bootstrap", icon: <FaCss3Alt />, level: 85 },
-        { name: "jQuery", icon: <FaJs />, level: 70 }
+        { name: "Node.js", icon: <FaNodeJs />, level: 90 },
+        { name: "Express.js", icon: <FaNodeJs />, level: 85 },
+        { name: "Supabase", icon: <FaDatabase />, level: 80 },
+        { name: "Firebase", icon: <FaDatabase />, level: 75 }
       ]
     },
     {
-      title: "Tools & Technologies",
-      icon: <FaTools />,
-      skills: [
-        { name: "Git", icon: <FaGitAlt />, level: 90 },
-        { name: "GitHub", icon: <FaGithub />, level: 85 },
-        { name: "VS Code", icon: <SiVisualstudiocode />, level: 95 },
-        { name: "Docker", icon: <FaDocker />, level: 60 },
-        { name: "AWS", icon: <FaAws />, level: 55 }
-      ]
-    },
-    {
-      title: "Databases",
+      title: "Databases & CMS",
       icon: <FaDatabase />,
       skills: [
-        { name: "MySQL", icon: <SiMysql />, level: 80 },
-        { name: "MongoDB", icon: <SiMongodb />, level: 70 },
-        { name: "SQLite", icon: <FaDatabase />, level: 75 }
+        { name: "MongoDB", icon: <SiMongodb />, level: 90 },
+        { name: "PostgreSQL", icon: <SiMysql />, level: 85 },
+        { name: "WordPress", icon: <FaCode />, level: 90 }
+      ]
+    },
+    {
+      title: "Stacks & Tools",
+      icon: <FaTools />,
+      skills: [
+        { name: "MERN Stack", icon: <FaReact />, level: 95 },
+        { name: "PERN Stack", icon: <FaReact />, level: 85 },
+        { name: "Git/GitHub", icon: <FaGithub />, level: 90 },
+        { name: "VS Code", icon: <SiVisualstudiocode />, level: 95 }
       ]
     }
   ];
 
   const softSkills = [
-    { name: "Problem Solving", description: "Analytical thinking and creative solutions" },
-    { name: "Team Collaboration", description: "Working effectively in team environments" },
-    { name: "Project Management", description: "Planning and executing technical projects" },
-    { name: "Communication", description: "Clear technical and non-technical communication" },
-    { name: "Time Management", description: "Meeting deadlines and prioritizing tasks" },
-    { name: "Continuous Learning", description: "Adapting to new technologies and trends" }
+    { name: "Problem Solving", description: "Analytical thinking and creative technical solutions" },
+    { name: "Clean Code", description: "Writing maintainable and scalable code" },
+    { name: "Client Communication", description: "Delivering projects based on client requirements" },
+    { name: "Full-Stack Development", description: "End-to-end application development" },
+    { name: "SEO Optimization", description: "Building SEO-friendly websites" },
+    { name: "Responsive Design", description: "Mobile-first and cross-device compatibility" }
   ];
 
   return (
@@ -176,27 +174,27 @@ const Skills = () => {
           <div className="summary-card card">
             <h3>Skills Summary</h3>
             <p>
-              With a strong foundation in multiple programming languages and frameworks, 
-              I'm equipped to tackle diverse technical challenges. My 4.0 GPA final year 
-              project demonstrates my ability to apply these skills effectively in 
-              real-world scenarios.
+              With expertise in MERN/PERN stack development and WordPress, I'm equipped to 
+              deliver scalable, modern web solutions. Successfully delivered multiple live 
+              client projects including Clenova.co.uk, demonstrating proficiency in full-stack 
+              development with real-world applications.
             </p>
             <div className="summary-highlights">
               <div className="highlight">
-                <span className="highlight-number">6+</span>
-                <span className="highlight-text">Programming Languages</span>
+                <span className="highlight-number">MERN</span>
+                <span className="highlight-text">Stack Expert</span>
               </div>
               <div className="highlight">
                 <span className="highlight-number">5+</span>
-                <span className="highlight-text">Frameworks & Libraries</span>
+                <span className="highlight-text">Client Projects</span>
               </div>
               <div className="highlight">
-                <span className="highlight-number">3+</span>
-                <span className="highlight-text">Database Technologies</span>
+                <span className="highlight-number">WordPress</span>
+                <span className="highlight-text">Specialist</span>
               </div>
               <div className="highlight">
-                <span className="highlight-number">4.0</span>
-                <span className="highlight-text">Final Year Project GPA</span>
+                <span className="highlight-number">1+</span>
+                <span className="highlight-text">Years Experience</span>
               </div>
             </div>
           </div>

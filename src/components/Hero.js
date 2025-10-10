@@ -43,13 +43,13 @@ const Hero = () => {
             </h1>
             
             <h2 className="hero-subtitle">
-              Passionate Developer | 4.0 GPA Final Year Project | Ready to Make an Impact
+              MERN Stack Web Developer | Full-Stack Developer | WordPress Expert
             </h2>
             
             <p className="hero-description">
-              A recent BS Computer Science graduate with a strong foundation in software development 
-              and a passion for creating innovative solutions. My final year project achieved a perfect 
-              4.0 GPA, demonstrating my commitment to excellence and technical proficiency.
+              Motivated MERN Stack Web Developer with skills in Next.js, React.js, Node.js, TypeScript, and MongoDB. 
+              Currently working as an Associate Web Developer at Neurodek, successfully delivered live client project 
+              Clenova.co.uk. Passionate about clean code, problem-solving, and scalable web solutions.
             </p>
             
             <div className="hero-buttons">
@@ -72,16 +72,16 @@ const Hero = () => {
             
             <div className="hero-stats">
               <div className="stat-item">
-                <div className="stat-number">4.0</div>
-                <div className="stat-label">Final Year Project GPA</div>
+                <div className="stat-number">1+</div>
+                <div className="stat-label">Years Experience</div>
               </div>
               <div className="stat-item">
-                <div className="stat-number">BS</div>
-                <div className="stat-label">Computer Science</div>
+                <div className="stat-number">5+</div>
+                <div className="stat-label">Client Projects</div>
               </div>
               <div className="stat-item">
-                <div className="stat-number">2.88</div>
-                <div className="stat-label">Overall CGPA</div>
+                <div className="stat-number">MERN</div>
+                <div className="stat-label">Stack Developer</div>
               </div>
             </div>
           </div>
@@ -89,9 +89,12 @@ const Hero = () => {
           <div className={`hero-image ${isVisible ? 'animate-fadeInRight' : ''}`}>
             <div className="image-container">
               <div className="profile-image">
-                <div className="image-placeholder">
-                  <FaCode className="placeholder-icon" />
-                </div>
+                <img 
+                  src="/IMG-20250910-WA0011.jpg" 
+                  alt="Hanzla Bin Shakeel" 
+                  className="profile-photo"
+                />
+                <div className="image-border"></div>
               </div>
               <div className="floating-elements">
                 <div className="floating-element element-1">
@@ -128,7 +131,7 @@ const Hero = () => {
             <FaGithub />
           </a>
           <a 
-            href="mailto:hanzla@example.com" 
+            href="mailto:hanzlabinshakiil@gmail.com" 
             className="social-link"
             aria-label="Email"
           >

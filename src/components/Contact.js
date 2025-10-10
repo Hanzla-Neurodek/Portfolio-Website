@@ -93,19 +93,19 @@ const Contact = () => {
     {
       icon: <FaEnvelope />,
       title: "Email",
-      value: "hanzla@example.com",
-      link: "mailto:hanzla@example.com"
+      value: "hanzlabinshakiil@gmail.com",
+      link: "mailto:hanzlabinshakiil@gmail.com"
     },
     {
       icon: <FaPhone />,
       title: "Phone",
-      value: "+1 (555) 123-4567",
-      link: "tel:+15551234567"
+      value: "+92 309 4665363",
+      link: "tel:+923094665363"
     },
     {
       icon: <FaMapMarkerAlt />,
       title: "Location",
-      value: "Your City, Country",
+      value: "Lahore, Punjab, Pakistan",
       link: "#"
     }
   ];
@@ -146,9 +146,10 @@ const Contact = () => {
             <div className="info-card card">
               <h3>Let's Start a Conversation</h3>
               <p>
-                Whether you have a project in mind, want to discuss opportunities, 
-                or just want to say hello, I'd love to hear from you. Feel free to 
-                reach out through any of the channels below.
+                I'm currently working as an Associate Web Developer at Neurodek and also available 
+                for freelance projects. Whether you need a MERN Stack developer, WordPress specialist, 
+                or want to discuss opportunities, I'd love to hear from you. Feel free to reach out 
+                through any of the channels below.
               </p>
               
               <div className="contact-details">
@@ -300,13 +301,13 @@ const Contact = () => {
           <div className="cta-card card">
             <h3>Ready to Work Together?</h3>
             <p>
-              I'm currently available for new opportunities and exciting projects. 
-              Whether you need a full-stack developer, web application specialist, 
-              or someone to bring your ideas to life, I'm here to help.
+              I'm currently working at Neurodek and also available for freelance work. 
+              Whether you need a MERN Stack developer, Full-Stack web developer, WordPress specialist, 
+              or someone to bring your ideas to life with modern, scalable solutions, I'm here to help.
             </p>
             <div className="cta-buttons">
               <a 
-                href="mailto:hanzla@example.com" 
+                href="mailto:hanzlabinshakiil@gmail.com" 
                 className="btn btn-primary"
               >
                 <FaEnvelope className="btn-icon" />
